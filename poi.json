@@ -1,0 +1,8 @@
+{
+    [
+        {"name" : "office", "lat": 41.3887, "lon": 2.1312},
+        {"name" : "home", "lat": 41.3921, "lon": 2.1557},
+        {"name" : "sagrada_familia", "lat": 48.1361, "lon": 11.5800}
+
+    ]
+}
