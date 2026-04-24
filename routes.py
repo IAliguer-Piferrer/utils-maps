@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
-from email.mime import application
 import os
-from wsgiref import headers
-from pyarrow import json
 import requests
-from tornado.web import url
 import polyline
 from dotenv import load_dotenv
 load_dotenv()

@@ -4,8 +4,6 @@ import streamlit as st
 import folium
 from routes import query_route
 from streamlit_folium import st_folium
-import streamlit.components.v1 as components
-import polyline
 
 def update_map(start_lat, start_lon, end_lat, end_lon, route_coords=None):
         mid_lat = (start_lat+end_lat) * 0.5
